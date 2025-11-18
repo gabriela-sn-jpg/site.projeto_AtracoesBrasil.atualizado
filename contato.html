@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!--RESPONSIVO EM CELULARES-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- LOGO DA ABA DO NAVEGADOR -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <!--LINCA O CSS-->
+    <link rel="stylesheet" href="contato.css">
+    <title>CONTATO</title>
+</head>
+<body class="light-theme">
+    <!-- âncora para o botão de voltar -->
+    <section id="topo">
+        <nav>
+             <!-- MENU DE NAVEGAÇÃO DO SITE -->
+            <a href="index.html">HOME</a>
+            <a href="contato.html">CONTATO</a>
+            <a href="quemsomos.html">QUEM SOMOS</a>
+            <a href="norte.html">NORTE</a>
+            <a href="nordeste.html">NORDESTE</a>
+            <a href="centrooeste.html">CENTRO-OESTE</a>
+            <a href="sudeste.html">SUDESTE</a>
+            <a href="sul.html">SUL</a>
+            <a href="turismogastronomico.html">TURISMO GASTRONÔMICO</a>
+            <a href="pacotesviagens.html">PACOTES VIAGENS</a>
+            <a href="mapa_site.html">MAPA SITE</a>
+        </nav>
+    </section><br>
+    <!-- Botão para alternar entre tema claro e escuro -->
+    <button class="btn">Dark</button>
+    <!--TÍTULO-->
+    <div class="mensagem">
+        <h1><i><span title="Entre em contato conosco!"><strong>CONTATO</strong></span></i></h1>
+    </div><br>
+    <div class="container">
+        <!-- FORMULÁRIO DE CONTATO -->
+        <form id="Formulario">
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" required><br><br>
+            <label for="cidade">Cidade:</label><br>
+            <input type="text" id="cidade" required><br><br>
+            <label for="assunto">Assunto:</label><br>
+            <select>
+                <option value="dúvida">Dúvida</option>
+                <option value="reclamação">Reclamação</option>
+                <option value="sugestões">Sugestões</option>
+            </select><br><br>
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea></textarea><br><br>
+            <legend>Gostaria de receber atualizações de nosso site?</legend>
+            <input type="checkbox" id="sim">
+            <label for="sim">Sim</label>
+            <input type="checkbox" id="não">
+            <label for="não">Não</label><br><br>
+            <!-- Botão de envio que abre uma mensagem para o usuário -->
+            <button onclick="exibe_alerta()">Enviar</button>
+        </form>
+        <!-- SCRIPT RESPONSÁVEL PELA MENSAGEM DE ENVIO DO FORMULÁRIO -->
+        <script>
+            function exibe_alerta() {
+                window.alert("As respostas foram salvas e enviadas!");
+            }
+        </script>
+    </div><br>
+    <div class="informacoes">
+        <ul>
+            <li><strong>Email:</strong> contato@atracoesbrasil.com<br></li>
+            <li><strong>Horário de atendimento:</strong> Segunda a Sexta das 9h às 18h.</li>
+            <li><strong>Endereço:</strong> Av. 88 A, 11 - Curitiba</li>
+            <li>(41) 3572-5051</li>
+        </ul>
+    </div>
+    <script>
+//mostra em qual página o usuário está (DEIXA O LINK DA PÁGINA NEGRITO E COM UNDERLINE)
+const linksMenu = document.querySelectorAll("nav a");
+
+linksMenu.forEach(link => {
+    if (link.href.includes(location.pathname)) {
+        link.style.fontWeight = "bold";
+        link.style.textDecoration = 'underline';
+    }
+});
+//BOTÃO DARK/LIGHT todas as páginas
+const switcher = document.querySelector('.btn'); /*para obter a referência do botão*/
+
+switcher.addEventListener('click', function(){
+    document.body.classList.toggle('dark-theme')
+
+    var className = document.body.className;
+    if(className == "light-theme") {
+        this.textContent ="Dark";
+        console.log('current class name: ' + className);
+    }
+    else{
+        this.textContent = "Light";
+    }
+});
+</script>
+
+    <noscript></noscript>
+    <!-- BOTÃO DE VOLTAR AO TOPO -->
+    <a href="#topo" class="seta">↑</a><br><br>
+    <div class="footer-pai">
+        <div class="footer-1">Atrações Brasil - Todos os direitos reservados - 2025</div>
+        <div class="footer-2">POLÍTICA DE PROTEÇÃO DE DADOS - <a
+                href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi/modelo_ppdp.pdf">&nbsp;Clique
+                aqui</a></div>
+        <div class="footer-3">Siga-nos:<br>📷Instagram: @atracoesbrasil<br>🎵Tiktok: Atracoes_Brasil</div>
+    </div>
+</body>
+
+</html>

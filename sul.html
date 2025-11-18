@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!--RESPONSIVO EM CELULARES-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- LOGO DA ABA DO NAVEGADOR -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <!-- LINCA AO CSS -->
+    <link rel="stylesheet" href="sul.css">
+    <title>SUL</title>
+</head>
+
+<body class="light-theme">
+    <!-- âncora para o botão de voltar -->
+    <section id="topo">
+        <nav>
+             <!-- MENU DE NAVEGAÇÃO DO SITE -->
+            <a href="index.html">HOME</a>
+            <a href="contato.html">CONTATO</a>
+            <a href="quemsomos.html">QUEM SOMOS</a>
+            <a href="norte.html">NORTE</a>
+            <a href="nordeste.html">NORDESTE</a>
+            <a href="centrooeste.html">CENTRO-OESTE</a>
+            <a href="sudeste.html">SUDESTE</a>
+            <a href="sul.html">SUL</a>
+            <a href="turismogastronomico.html">TURISMO GASTRONÔMICO</a>
+            <a href="pacotesviagens.html">PACOTES VIAGENS</a>
+            <a href="mapa_site.html">MAPA SITE</a>
+        </nav>
+    </section><br>
+    <!-- Botão para alternar entre tema claro e escuro -->
+    <button class="btn">Dark</button>
+    <!--TÍTULO-->
+    <h1><i><span title="Sul brasileiro"><strong>SUL</strong></span></h1></i><br>
+    <div class="container">
+        <ol><!-- CONTEÚDO DO CONTAINER -->
+
+            <div class="divisoria-1">
+                <li><strong>Cataratas do Iguaçu - Foz do Iguaçu</strong></li>
+                <p>As Cataratas do Iguaçu são um conjunto de cerca de 275 quedas d'água no rio Iguaçu, localizado na
+                    fronteira entre o Brasil e a Argentina. Consideradas uma das Sete Maravilhas Naturais do Mundo, são
+                    um espetáculo de beleza natural. Elas se estendem por ambos os lados da fronteira, com a maior parte
+                    da extensão e volume d'água pertencendo ao lado argentino, enquanto o lado brasileiro oferece vistas
+                    panorâmicas impressionantes.</p><br>
+                <img src="https://www.destino.foz.br/wp-content/uploads/2022/07/Cataratas-001-1600x1200-1.jpg" class="zoom-img"><br>
+            </div>
+            <div class="divisoria-2">
+                <li><strong>Jardim Botânico - Curitiba</strong></li>
+                <p>O Jardim Botânico de Curitiba, ou Jardim Botânico Francisca Rischbieter, é um dos principais pontos
+                    turísticos da cidade de Curitiba, capital do estado brasileiro do Paraná. Localiza-se no bairro
+                    Jardim Botânico. Em 2007 foi o monumento mais votado numa eleição para escolha das Sete Maravilhas
+                    do Brasil, promovido pelo site Mapa-Mundi.</p>
+                <img src="https://www.demochilaecaneca.com.br/wp-content/uploads/2017/07/Jardim-Bot%C3%A2nico-de-Curitiba-3.jpg" class="zoom-img"><br>
+            </div>
+            <div class="divisoria-3">
+                <li><strong>Ópera de Arame - Curitiba</strong></li>
+                <p>A Ópera de Arame é um famoso teatro em Curitiba, conhecido por sua estrutura metálica e transparente,
+                    que oferece uma experiência cultural única em meio à natureza, um espaço versátil que acolhe uma
+                    variedade de eventos, incluindo concertos, peças teatrais e festivais culturais. Com capacidade para
+                    1.572 espectadores, o local é famoso por sua acústica excepcional e pela beleza do cenário ao redor.
+                </p>
+                <img src="https://operadearame.com/wp-content/uploads/2022/02/Captura-de-tela-2022-02-03-224944.png" class="zoom-img"><br>
+            </div>
+            <div class="divisoria-4">
+                <li><strong>Florianópolis - Santa Catarina</strong></li>
+                <p>Florianópolis, conhecido coloquialmente como Floripa, é um município brasileiro, capital do estado de
+                    Santa Catarina, Região Sul do país. O município é composto pela ilha principal, a ilha de Santa
+                    Catarina, a parte continental e algumas pequenas ilhas circundantes. Florianópolis é também
+                    apelidado de "Ilha da Magia", decorrente de seus folclóricos contos e histórias de bruxas e
+                    criaturas mágicas que habitam na ilha.</p>
+                <img src="https://s3-sa-east-1.amazonaws.com/widesysw1238/banners/ponte.jpg" class="zoom-img"><br>
+            </div>
+            <div class="divisoria-5">
+                <li><strong>Portro Alegre - Rio Grande do Sul</strong></li>
+                <p>Capital do Rio Grande do Sul, Porto Alegre é uma cidade vibrante, cultural e acolhedora, situada às
+                    margens do lago Guaíba. Conhecida por seu belo pôr do sol, a cidade reúne modernidade e tradição,
+                    com uma rica cena artística, gastronômica e histórica. Entre seus principais pontos turísticos estão
+                    o Mercado Público, o Parque da Redenção, o Museu Iberê Camargo e a Usina do Gasômetro. Com
+                    influências diversas e um espírito urbano acolhedor, Porto Alegre é um destino que reflete a
+                    essência gaúcha e o dinamismo do sul do Brasil.</p>
+                <img src="https://a.cdn-hotels.com/gdcs/production54/d1484/9bba5297-47b5-46e0-931b-abcc17053949.jpg"
+                    class="zoom-img">
+            </div>
+        </ol>
+    </div>
+    <script>
+//imagem maior
+document.addEventListener("DOMContentLoaded", function() {
+
+    const imagens = document.querySelectorAll(".zoom-img");
+
+    imagens.forEach(img => {
+        img.addEventListener("click", () => {
+
+            // fundo escuro
+            const overlay = document.createElement("div");
+            overlay.style.position = "fixed";
+            overlay.style.top = "0";
+            overlay.style.left = "0";
+            overlay.style.width = "100%";
+            overlay.style.height = "100%";
+            overlay.style.background = "rgba(0,0,0,0.85)";
+            overlay.style.display = "flex";
+            overlay.style.justifyContent = "center";
+            overlay.style.alignItems = "center";
+            overlay.style.cursor = "zoom-out";
+            overlay.style.zIndex = "9999";
+
+            // imagem ampliada
+            const imgGrande = document.createElement("img");
+            imgGrande.src = img.src;
+            imgGrande.style.maxWidth = "80%";
+            imgGrande.style.maxHeight = "80%";
+            imgGrande.style.borderRadius = "10px";
+            imgGrande.style.boxShadow = "0 0 20px rgba(255,255,255,0.5)";
+
+            overlay.appendChild(imgGrande);
+            document.body.appendChild(overlay);
+
+            // fechar ao clicar
+            overlay.addEventListener("click", () => overlay.remove());
+        });
+    });
+
+});
+//mostra em qual página o usuário está (DEIXA O LINK DA PÁGINA NEGRITO E COM UNDERLINE)
+const linksMenu = document.querySelectorAll("nav a");
+
+linksMenu.forEach(link => {
+    if (link.href.includes(location.pathname)) {
+        link.style.fontWeight = "bold";
+        link.style.textDecoration = 'underline';
+    }
+});
+//BOTÃO DARK/LIGHT todas as páginas
+const switcher = document.querySelector('.btn'); /*para obter a referência do botão*/
+
+switcher.addEventListener('click', function(){
+    document.body.classList.toggle('dark-theme')
+
+    var className = document.body.className;
+    if(className == "light-theme") {
+        this.textContent ="Dark";
+        console.log('current class name: ' + className);
+    }
+    else{
+        this.textContent = "Light";
+    }
+});
+</script>
+
+    <noscript></noscript>
+    <!-- BOTÃO DE VOLTAR AO TOPO -->
+    <a href="#topo" class="seta">↑</a><br><br>
+    <div class="footer-pai">
+        <div class="footer-1">Atrações Brasil - Todos os direitos reservados - 2025</div>
+        <div class="footer-2">POLÍTICA DE PROTEÇÃO DE DADOS - <a
+                href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi/modelo_ppdp.pdf">&nbsp;Clique
+                aqui</a></div>
+        <div class="footer-3">Siga-nos:<br>📷Instagram: @atracoesbrasil<br>🎵Tiktok: Atracoes_Brasil</div>
+    </div>
+
+</body>
+
+</html>

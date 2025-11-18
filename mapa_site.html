@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <!--RESPONSIVO EM CELULARES-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- LOGO DA ABA DO NAVEGADOR -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <title>MAPA DO SITE</title>
+  <br>
+  <header>
+    <!-- âncora para o botão de voltar -->
+    <section id="topo">
+      <div class="voltaahome">
+        <a href="index.html">🏠 VOLTAR À HOME</a>
+      </div>
+    </section>
+  </header>
+
+<body class="light-theme">
+  <!-- Botão para alternar entre tema claro e escuro -->
+  <button class="btn">Dark</button>
+  <br>
+  <!--TÍTULO-->
+  <h1><i><span title="Mapa Site"><strong>Mapa Site</strong></span></i></h1>
+  <br>
+  <div class="container">
+    <ul>
+      <!-- CONTEÚDO DO CONTAINER -->
+      <a href="index.html">HOME</a><br><br>
+      <a href="quem-somos.html">QUEM SOMOS</a><br><br>
+      <a href="contato.html">CONTATO</a><br><br>
+      <a href="norte.html">NORTE</a><br><br>
+      <a href="nordeste.html">NORDESTE</a><br><br>
+      <a href="centro-oeste.html">CENTRO-OESTE</a><br><br>
+      <a href="sudeste.html">SUDESTE</a><br><br>
+      <a href="sul.html">SUL</a><br><br>
+      <a href="turismo-gastronomico.html">TURISMO GASTRONÔMICO</a><br><br>
+      <a href="pacotes.html">PACOTES VIAGENS</a><br><br>
+      <a href="mapa_site.html" target="_blank">MAPA SITE</a><br><br>
+    </ul>
+  </div>
+  <script>
+    //BOTÃO DARK/LIGHT todas as páginas
+const switcher = document.querySelector('.btn'); /*para obter a referência do botão*/
+
+switcher.addEventListener('click', function(){
+    document.body.classList.toggle('dark-theme')
+
+    var className = document.body.className;
+    if(className == "light-theme") {
+        this.textContent ="Dark";
+        console.log('current class name: ' + className);
+    }
+    else{
+        this.textContent = "Light";
+    }
+});
+  </script>
+  <noscript></noscript>
+  <!-- BOTÃO DE VOLTAR AO TOPO -->
+  <a href="#topo" class="seta">↑</a><br><br>
+  <div class="footer-pai">
+    <div class="footer-1">Atrações Brasil - Todos os direitos reservados - 2025</div>
+    <div class="footer-2">POLÍTICA DE PROTEÇÃO DE DADOS - <a
+        href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi/modelo_ppdp.pdf">&nbsp;Clique
+        aqui</a></div>
+    <div class="footer-3">Siga-nos:<br>📷Instagram: @atracoesbrasil<br>🎵Tiktok: Atracoes_Brasil</div>
+  </div>
+</body>
+</div>
+
+<style>
+  @media (max-width: 768px) {
+
+    .footer-pai {
+      flex-wrap: wrap;
+      width: 98%;
+    }
+
+    .footer-1,
+    .footer-2,
+    .footer-3 {
+      height: auto;
+      padding: 15px;
+      width: 100%;
+    }
+
+    h1 {
+      width: 80%;
+      font-size: 19px;
+    }
+  }
+
+  @media (max-width: 480px) {
+
+    .container {
+      width: 95%;
+      padding: 10px;
+      margin: auto;
+    }
+
+    .footer-pai {
+      flex-direction: column;
+      align-items: stretch;
+      margin: auto;
+      width: 98%;
+    }
+
+    .footer-1,
+    .footer-2,
+    .footer-3 {
+      flex: 0 1 100%;
+      height: auto;
+      padding: 8px;
+      width: 70%;
+      height: 80px;
+      margin: auto;
+    }
+
+    a {
+      font-size: 15px;
+    }
+
+    h1 {
+      width: 60%;
+      height: 60px;
+      font-size: 19px;
+    }
+
+    .btn {
+      top: 380px;
+      left: 10px;
+      height: 50px;
+      width: 50px;
+    }
+  }
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: auto;
+    background-image: linear-gradient(rgb(245, 245, 153), rgb(206, 255, 206), rgb(103, 168, 221));
+    padding: 30px;
+    border-radius: 15px;
+    width: 85%;
+  }
+
+  h1 {
+    background-color: rgb(60, 148, 199);
+    border-radius: 3%/20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 60%;
+    height: 60px;
+    align-items: center;
+    margin: auto;
+    font-size: 19px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  }
+
+  .footer-pai {
+    background-color: rgb(167, 166, 166);
+    width: 90%;
+    text-align: center;
+    height: auto;
+    padding: 1%;
+    border-radius: 3%/ 30px;
+    margin: auto;
+  }
+
+  .footer-1,
+  .footer-2,
+  .footer-3 {
+    background-color: rgb(173, 173, 173);
+    height: 80px;
+    border-radius: 2%/20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 95%;
+    margin: auto;
+  }
+
+  li {
+    font-size: 22px;
+  }
+
+  .voltaahome a {
+    display: flex;
+    justify-content: center;
+  }
+
+  a {
+    text-decoration: none;
+    color: blue;
+  }
+
+  a:hover {
+    color: gray;
+    text-decoration: underline;
+  }
+
+  .footer-pai {
+    background-color: rgb(167, 166, 166);
+    width: 90%;
+    text-align: center;
+    height: auto;
+    padding: 1%;
+    border-radius: 3%/ 30px;
+    gap: 30px auto;
+    margin: auto;
+  }
+
+  .footer-1,
+  .footer-2,
+  .footer-3 {
+    background-color: rgb(173, 173, 173);
+    height: 80px;
+    border-radius: 2%/20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 95%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /*rolagem SETA*/
+  }
+
+  .seta {
+    bottom: 20px;
+    right: 20px;
+    background-color: aliceblue;
+    padding: 10px 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 24px;
+  }
+
+  .btn {
+    position: absolute;
+    top: 225px;
+    left: 10px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    color: var(--btnFontColor);
+    background-color: var(--btnBg);
+  }
+
+  .btn:focus {
+    outline-style: none;
+  }
+
+  .light-theme {
+    --bg: var(--white);
+    --fontColor: var(--black);
+    --btnBg: var(--black);
+    --btnFontColor: var(--white);
+  }
+
+  .dark-theme {
+    --bg: var(--black);
+    --fontColor: var(--black);
+    --btnBg: var(--white);
+    --btnFontColor: var(--black);
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fontColor);
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  :root {
+    --green: #00a878;
+    --black: #1a1a1a;
+    --white: #ffffff;
+  }
+</style>
+</head>
+
+</html>

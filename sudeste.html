@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!--RESPONSIVO EM CELULARES-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- LOGO DA ABA DO NAVEGADOR -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <!-- LINCA AO CSS -->
+    <link rel="stylesheet" href="sudeste.css">
+    <title>SUDESTE</title>
+</head>
+
+<body class="light-theme">
+    <!-- âncora para o botão de voltar -->
+    <section id="topo">
+        <nav>
+             <!-- MENU DE NAVEGAÇÃO DO SITE -->
+            <a href="index.html">HOME</a>
+            <a href="contato.html">CONTATO</a>
+            <a href="quemsomos.html">QUEM SOMOS</a>
+            <a href="norte.html">NORTE</a>
+            <a href="nordeste.html">NORDESTE</a>
+            <a href="centrooeste.html">CENTRO-OESTE</a>
+            <a href="sudeste.html">SUDESTE</a>
+            <a href="sul.html">SUL</a>
+            <a href="turismogastronomico.html">TURISMO GASTRONÔMICO</a>
+            <a href="pacotesviagens.html">PACOTES VIAGENS</a>
+            <a href="mapa_site.html">MAPA SITE</a>
+        </nav>
+    </section><br>
+    <!-- Botão para alternar entre tema claro e escuro -->
+    <button class="btn">Dark</button>
+    <!--TÍTULO-->
+    <h1><i><span title="Sudeste brasileiro"><strong>SUDESTE</strong></span></i></h1><br>
+    <div class="container">
+        <ol>
+            <!-- CONTEÚDO DO CONTAINER -->
+            <div class="divisoria-1">
+                <li><strong>Pão de Açúcar - Rio de Janeiro</strong></li>
+                <ul>
+                    <p>Monumento Natural dos Morros do Pão de Açúcar e da Urca é um complexo de morros localizado no
+                        bairro da Urca, na cidade do Rio de Janeiro, no Brasil. É composto pelo Morro do Pão de Açúcar e
+                        pelo Morro da Urca.</p>
+                </ul>
+                <img
+                    src="https://blog.123milhas.com/wp-content/uploads/2023/02/conheca-cinco-curiosidades-sobre-o-bondinho-pao-de-acucar-conexao123-1.jpg" class="zoom-img"><br>
+            </div>
+            <div class="divisoria-2">
+                <li><strong>Avenida Paulista - São Paulo</strong></li>
+                <ul>
+                    <p>Avenida Paulista é o mais importante e simbólico logradouro do município de São Paulo, o mais
+                        populoso e rico do Brasil. Localiza-se no limite entre as zonas Centro-Sul, Central e Oeste,
+                        numa das regiões mais elevadas da cidade, denominada Espigão da Paulista.</p>
+                </ul>
+                <img src="https://www.civitatis.com/f/brasil/sao-paulo/visita-guiada-avenida-paulista-r32.jpg" class="zoom-img"><br>
+            </div>
+            <div class="container-3">
+                <li><strong>Ouro Preto - Minas Gerais</strong></li>
+                <p>Uma cidade colonial na Serra do Espinhaço, na zona leste do Brasil. É conhecida pela arquitetura
+                    barroca, que inclui pontes, fontes e praças, e pelas ruas calcetadas íngremes e sinuosas. A Praça
+                    central de Tiradentes recebeu o nome do mártir da independência brasileira. Existem várias igrejas e
+                    capelas por toda a cidade, incluindo a Igreja de São Francisco de Assis, do século XVIII.</p>
+                <img
+                    src="https://th.bing.com/th/id/R.f28789b92880e6acf5285705b3dcb43a?rik=Ks52C5jddsUoWg&pid=ImgRaw&r=0" class="zoom-img"><br>
+            </div>
+            <div class="divisoria-4">
+                <li><strong>Inhotim - Minas Gerais</strong></li>
+                <ul>
+                    <p>O Instituto Inhotim é a sede de um dos mais importantes acervos de arte contemporânea do Brasil e
+                        considerado o maior museu a céu aberto do mundo. Está localizado em Brumadinho, uma cidade com
+                        38 mil habitantes, a 60 quilômetros de Belo Horizonte.</p>
+                </ul>
+                <img
+                    src="https://1.bp.blogspot.com/-QToorYPw4fI/W5KRjlE1C6I/AAAAAAACips/4BGpr47JjLITKfxhEozQ61HQMU5zKHVtQCLcBGAs/s1600/INHOTIM-05.jpg" class="zoom-img"><br>
+            </div>
+            <div class="container-5">
+                <li><strong>Vitória - Espírito Santo</strong></li>
+                <ul>
+                    <p>Capital do estado de Espírito Santo, no sudeste do Brasil. É conhecida pelas praias arenosas como
+                        Camburi e Curva da Jurema. O centro da cidade inclui a Catedral Metropolitana do século XX, com
+                        vitrais. Nas proximidades, a degradada Capela de Santa Luzia data do século XVI. Junto ao rio de
+                        Santa Maria encontra-se o grande Palácio Anchieta, sede do governo do estado.</p>
+                </ul>
+                <img
+                    src="https://guiaviajarmelhor.com.br/wp-content/uploads/2020/05/o-que-fazer-em-vitoria-22-1280x853.jpg" class="zoom-img">
+            </div>
+            <br>
+    </div>
+    </ol>
+    </div>
+    <script>
+//imagem maior
+document.addEventListener("DOMContentLoaded", function() {
+
+    const imagens = document.querySelectorAll(".zoom-img");
+
+    imagens.forEach(img => {
+        img.addEventListener("click", () => {
+
+            // fundo escuro
+            const overlay = document.createElement("div");
+            overlay.style.position = "fixed";
+            overlay.style.top = "0";
+            overlay.style.left = "0";
+            overlay.style.width = "100%";
+            overlay.style.height = "100%";
+            overlay.style.background = "rgba(0,0,0,0.85)";
+            overlay.style.display = "flex";
+            overlay.style.justifyContent = "center";
+            overlay.style.alignItems = "center";
+            overlay.style.cursor = "zoom-out";
+            overlay.style.zIndex = "9999";
+
+            // imagem ampliada
+            const imgGrande = document.createElement("img");
+            imgGrande.src = img.src;
+            imgGrande.style.maxWidth = "80%";
+            imgGrande.style.maxHeight = "80%";
+            imgGrande.style.borderRadius = "10px";
+            imgGrande.style.boxShadow = "0 0 20px rgba(255,255,255,0.5)";
+
+            overlay.appendChild(imgGrande);
+            document.body.appendChild(overlay);
+
+            // fechar ao clicar
+            overlay.addEventListener("click", () => overlay.remove());
+        });
+    });
+
+});
+//mostra em qual página o usuário está (DEIXA O LINK DA PÁGINA NEGRITO E COM UNDERLINE)
+const linksMenu = document.querySelectorAll("nav a");
+
+linksMenu.forEach(link => {
+    if (link.href.includes(location.pathname)) {
+        link.style.fontWeight = "bold";
+        link.style.textDecoration = 'underline';
+    }
+});
+//BOTÃO DARK/LIGHT todas as páginas
+const switcher = document.querySelector('.btn'); /*para obter a referência do botão*/
+
+switcher.addEventListener('click', function(){
+    document.body.classList.toggle('dark-theme')
+
+    var className = document.body.className;
+    if(className == "light-theme") {
+        this.textContent ="Dark";
+        console.log('current class name: ' + className);
+    }
+    else{
+        this.textContent = "Light";
+    }
+});
+</script>
+
+    <noscript></noscript>
+    <!-- BOTÃO DE VOLTAR AO TOPO -->
+    <a href="#topo" class="seta">↑</a><br><br>
+    <div class="footer-pai">
+        <div class="footer-1">Atrações Brasil - Todos os direitos reservados - 2025</div>
+        <div class="footer-2">POLÍTICA DE PROTEÇÃO DE DADOS - <a
+                href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi/modelo_ppdp.pdf">&nbsp;Clique
+                aqui</a></div>
+        <div class="footer-3">Siga-nos:<br>📷Instagram: @atracoesbrasil<br>🎵Tiktok: Atracoes_Brasil</div>
+    </div>
+</body>
+
+</html>

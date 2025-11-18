@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!--RESPONSIVO EM CELULARES-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- LOGO DA ABA DO NAVEGADOR -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <!-- LINCA AO CSS -->
+    <link rel="stylesheet" href="nordeste.css">
+    <title>NORDESTE</title>
+</head>
+
+<body class="light-theme">
+    <!-- âncora para o botão de voltar -->
+    <section id="topo">
+        <nav>
+             <!-- MENU DE NAVEGAÇÃO DO SITE -->
+            <a href="index.html">HOME</a>
+            <a href="contato.html">CONTATO</a>
+            <a href="quemsomos.html">QUEM SOMOS</a>
+            <a href="norte.html">NORTE</a>
+            <a href="nordeste.html">NORDESTE</a>
+            <a href="centrooeste.html">CENTRO-OESTE</a>
+            <a href="sudeste.html">SUDESTE</a>
+            <a href="sul.html">SUL</a>
+            <a href="turismogastronomico.html">TURISMO GASTRONÔMICO</a>
+            <a href="pacotesviagem.html">PACOTES VIAGENS</a>
+            <a href="mapa_site.html">MAPA SITE</a>
+        </nav>
+    </section><br>
+    <!-- Botão para alternar entre tema claro e escuro -->
+    <button class="btn">Dark</button>
+    <!--TÍTULO-->
+    <h1><i><span title="Nordeste brasileiro"><strong>NORDESTE</strong></span></i></h1>
+    <br>
+    <div class="container">
+        <ol>
+            <!-- CONTEÚDO DO CONTAINER -->
+            <div class="container-1">
+                <li><strong>Salvador - Bahia</strong></li>
+                <p>Salvador, a capital do estado da Bahia no nordeste do Brasil, é conhecida pela arquitetura colonial
+                    portuguesa, pela cultura afrobrasileira e pelo litoral tropical. O bairro do Pelourinho é seu
+                    coração histórico, com vielas de paralelepípedo terminando em praças grandes, prédios coloridos e
+                    igrejas barrocas, como São Francisco, com trabalhos em madeira revestidos com ouro.</p>
+                <img
+                    src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/43/ac/8f/pelourinho.jpg?w=900&h=500&s=1" class="zoom-img">
+            </div><br>
+            <div class="container-2">
+                <li><strong>Porto de Galinhas - Pernambuco</strong></li>
+                <p>Porto de Galinhas é uma praia localizada no distrito homônimo, pertencente ao município de Ipojuca,
+                    no estado de Pernambuco, Brasil. A região possui piscinas de águas claras e mornas formadas entre
+                    corais, além de estuários, mangues, areia branca e coqueirais.</p>
+                <img
+                    src="https://www.dicasdeviagem.com/wp-content/uploads/2022/01/piscinas-naturais-porto-de-galinhas.jpg" class="zoom-img">
+            </div><br>
+            <div class="container-3">
+                <li><strong>Chapada Diamantina - Bahia</strong></li>
+                <p>A Chapada Diamantina é uma região de serras, situada no centro do estado brasileiro da Bahia, parte
+                    de uma vasta cordilheira conhecida por Cadeia do Espinhaço " é um extenso planalto, que corresponde
+                    a 15% do Estado da Bahia" Nela nascem quase todos os rios das bacias do Paraguaçu, do Jacuípe e do
+                    Rio de Contas.</p>
+                <img src="https://www.melhoresdestinos.com.br/wp-content/uploads/2019/10/chapada-diamantina.jpg" class="zoom-img">
+            </div><br>
+            <div class="divisoria-4">
+                <li><strong>Jericoacoara - Ceará</strong></li>
+                <p>Todas as suas ruas são de areia, o que incentiva o uso de veículos 4x4 ou locomoção a pé; a vila não
+                    tem postes de luz para preservar a visão das estrelas. O nome "Jericoacoara" vem do tupi e significa
+                    "buraco das tartarugas". O lugar também é famoso por ter sido eleito uma das praias mais bonitas do
+                    mundo e por ser um paraíso para esportes como kitesurf e windsurf, impulsionados pelos ventos
+                    alísios.</p>
+                <img src="https://a.cdn-hotels.com/gdcs/production131/d178/f79b68f3-88e7-41e9-a09a-1a248167c12f.jpg" class="zoom-img">
+            </div><br>
+            <div class="divisoria-5">
+                <li><strong>Fernando de Noronha - Pernambuco</strong></li>
+                <p>Fernando de Noronha é um arquipélago vulcânico situado a cerca de 350 quilómetros ao largo da costa
+                    nordeste do Brasil. Tem o nome da sua maior ilha, um parque marinho e santuário ecológico protegido
+                    com uma linha costeira recortada e vários ecossistemas. É reconhecida pelas suas praias pouco
+                    urbanizadas e por atividades como mergulho e snorkeling. As tartarugas marinhas, as raias, os
+                    golfinhos e os tubarões dos recifes nadam nas águas quentes e cristalinas.</p>
+                <img src="https://focoturismo.com.br/dicas/wp-content/uploads/2019/08/noronha.jpg" class="zoom-img">
+            </div><br>
+    </div>
+    <br>
+    </div>
+    </ol>
+    </div>
+    <script>
+//imagem maior
+document.addEventListener("DOMContentLoaded", function() {
+
+    const imagens = document.querySelectorAll(".zoom-img");
+
+    imagens.forEach(img => {
+        img.addEventListener("click", () => {
+
+            // fundo escuro
+            const overlay = document.createElement("div");
+            overlay.style.position = "fixed";
+            overlay.style.top = "0";
+            overlay.style.left = "0";
+            overlay.style.width = "100%";
+            overlay.style.height = "100%";
+            overlay.style.background = "rgba(0,0,0,0.85)";
+            overlay.style.display = "flex";
+            overlay.style.justifyContent = "center";
+            overlay.style.alignItems = "center";
+            overlay.style.cursor = "zoom-out";
+            overlay.style.zIndex = "9999";
+
+            // imagem ampliada
+            const imgGrande = document.createElement("img");
+            imgGrande.src = img.src;
+            imgGrande.style.maxWidth = "80%";
+            imgGrande.style.maxHeight = "80%";
+            imgGrande.style.borderRadius = "10px";
+            imgGrande.style.boxShadow = "0 0 20px rgba(255,255,255,0.5)";
+
+            overlay.appendChild(imgGrande);
+            document.body.appendChild(overlay);
+
+            // fechar ao clicar
+            overlay.addEventListener("click", () => overlay.remove());
+        });
+    });
+
+});
+//mostra em qual página o usuário está (DEIXA O LINK DA PÁGINA NEGRITO E COM UNDERLINE)
+const linksMenu = document.querySelectorAll("nav a");
+
+linksMenu.forEach(link => {
+    if (link.href.includes(location.pathname)) {
+        link.style.fontWeight = "bold";
+        link.style.textDecoration = 'underline';
+    }
+});
+//BOTÃO DARK/LIGHT todas as páginas
+const switcher = document.querySelector('.btn'); /*para obter a referência do botão*/
+
+switcher.addEventListener('click', function(){
+    document.body.classList.toggle('dark-theme')
+
+    var className = document.body.className;
+    if(className == "light-theme") {
+        this.textContent ="Dark";
+        console.log('current class name: ' + className);
+    }
+    else{
+        this.textContent = "Light";
+    }
+});
+</script>
+
+    <noscript></noscript>
+    <!-- BOTÃO DE VOLTAR AO TOPO -->
+    <a href="#topo" class="seta">↑</a><br><br>
+    <div class="footer-pai">
+        <div class="footer-1">Atrações Brasil - Todos os direitos reservados - 2025</div>
+        <div class="footer-2">POLÍTICA DE PROTEÇÃO DE DADOS - <a
+                href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi/modelo_ppdp.pdf">&nbsp;Clique
+                aqui</a></div>
+        <div class="footer-3">Siga-nos:<br>📷Instagram: @atracoesbrasil<br>🎵Tiktok: Atracoes_Brasil</div>
+    </div>
+</body>
+
+</html>

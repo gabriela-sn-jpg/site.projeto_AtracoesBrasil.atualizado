@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!--RESPONSIVO EM CELULARES-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- LOGO DA ABA DO NAVEGADOR -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <!-- LINCA AO CSS -->
+    <link rel="stylesheet" href="centrooeste.css">
+    <title>CENTRO-OESTE</title>
+</head>
+
+<body class="light-theme">
+    <!-- âncora para o botão de voltar -->
+    <section id="topo">
+        <nav>
+             <!-- MENU DE NAVEGAÇÃO DO SITE -->
+            <a href="index.html">HOME</a>
+            <a href="contato.html">CONTATO</a>
+            <a href="quemsomos.html">QUEM SOMOS</a>
+            <a href="norte.html">NORTE</a>
+            <a href="nordeste.html">NORDESTE</a>
+            <a href="centrooeste.html">CENTRO-OESTE</a>
+            <a href="sudeste.html">SUDESTE</a>
+            <a href="sul.html">SUL</a>
+            <a href="turismogastronomico.html">TURISMO GASTRONÔMICO</a>
+            <a href="pacotesviagem.html">PACOTES VIAGENS</a>
+            <a href="mapa_site.html">MAPA SITE</a>
+        </nav>
+    </section><br>
+    <!-- Botão para alternar entre tema claro e escuro -->
+    <button class="btn">Dark</button>
+    <!--TÍTULO-->
+    <h1><i><span title="Centro-Oeste brasileiro"><strong>CENTRO-OESTE</strong></span></i></h1><br>
+    <div class="container">
+        <ol>
+            <!-- CONTEÚDO DO CONTAINER -->
+            <li><strong>Chapada dos Veadeiros - Goiás</strong></li>
+            <p>O Parque Nacional da Chapada dos Veadeiros fica no estado de Goiás, no centro do Brasil. É conhecido
+                pelos deslumbrantes desfiladeiros e formações de cristais de quartzo. O rio Preto tem piscinas rochosas
+                e quedas de água, algumas delas com mais de 100 metros de altura. O parque de biodiversidade alberga
+                várias espécies de orquídeas e de vida selvagem, incluindo tatus, jaguares e tucanos. O acesso ao parque
+                faz-se através das cidades vizinhas do Alto Paraíso de Goiás ou de São Jorge.
+            <p>
+                <img
+                    src="https://static.wixstatic.com/media/c93712_1fd78e560b7e41f6a294365fd9674f80~mv2_d_1712_1283_s_2.jpg" class="zoom-img">
+                <li><strong>Pantanal - Mato Grosso e Mato Grosso do Sul</strong></li>
+            <p>O Complexo do Pantanal, ou simplesmente Pantanal, é um bioma constituído principalmente por uma savana
+                estépica, alagada em sua maior parte, com 250 000 quilômetros quadrados de extensão e uma altitude média
+                de 100 m.</p>
+            <img
+                src="https://1.bp.blogspot.com/-rcVvPfEbhoA/WOY94NMBzfI/AAAAAAACFog/rhknKaru1owUtK1rsUghtSg9OVhQ5pkRwCLcB/s1600/Pantanal%252C_Mato_Grosso%252C_Brasil.jpg" class="zoom-img"><br>
+            <li><strong>Brasília - Distrito Federal</strong></li>
+            <p>Inaugurada como capital do Brasil em 1960, é uma cidade planeada que se distingue pela sua arquitetura
+                branca e moderna, essencialmente concebida por Oscar Niemeyer. Disposta em forma de avião, a sua
+                "fuselagem" é o Eixo Monumental, 2 avenidas amplas flanqueadas por um enorme parque. No "cockpit"
+                encontra-se a Praça dos Três Poderes, cujo nome provém das 3 agências do governo que a rodeiam.</p>
+            <img src="https://static.mundoeducacao.uol.com.br/mundoeducacao/2021/04/brasilia.jpg" class="zoom-img"><br>
+            <li><strong>Bonito - Mato Grosso do Sul</strong></li>
+            <p>Uma cidade e centro de ecoturismo no estado brasileiro de Mato Grosso do Sul. A área circundante é
+                conhecida pelos rios de água translúcida, como o Rio da Prata, um destino de snorkeling repleto de
+                peixes. O Abismo Anhumas é uma enorme caverna coberta de estalactites que permite a prática de rapel e
+                de mergulho num lago subterrâneo. Bandos de araras criam ninhos no profundo Buraco das Araras, de cor
+                ocre.</p>
+            <img
+                src="https://www.guiadasemana.com.br/contentFiles/image/opt_w1180h738/2019/06/FEA/63934_shutterstock-1174572169-bonito.jpg" class="zoom-img"><br>
+            <li><strong>Pirenópolis - Goiás</strong></li>
+            <p>Também conhecida como Piri, é um município histórico localizado no estado brasileiro de Goiás. É
+                conhecida pelas cachoeiras e pela arquitetura colonial portuguesa, além de uma festa popular envolvendo
+                cavalos montados chamada Festa do Divino Espírito Santo que acontece 45 dias após a Páscoa.</p>
+            <img src="https://live.staticflickr.com/1248/534340282_6134a308d2_b.jpg" class="zoom-img"><br>
+        </ol>
+    </div>
+    <script>
+//imagem maior
+document.addEventListener("DOMContentLoaded", function() {
+
+    const imagens = document.querySelectorAll(".zoom-img");
+
+    imagens.forEach(img => {
+        img.addEventListener("click", () => {
+
+            // fundo escuro
+            const overlay = document.createElement("div");
+            overlay.style.position = "fixed";
+            overlay.style.top = "0";
+            overlay.style.left = "0";
+            overlay.style.width = "100%";
+            overlay.style.height = "100%";
+            overlay.style.background = "rgba(0,0,0,0.85)";
+            overlay.style.display = "flex";
+            overlay.style.justifyContent = "center";
+            overlay.style.alignItems = "center";
+            overlay.style.cursor = "zoom-out";
+            overlay.style.zIndex = "9999";
+
+            // imagem ampliada
+            const imgGrande = document.createElement("img");
+            imgGrande.src = img.src;
+            imgGrande.style.maxWidth = "80%";
+            imgGrande.style.maxHeight = "80%";
+            imgGrande.style.borderRadius = "10px";
+            imgGrande.style.boxShadow = "0 0 20px rgba(255,255,255,0.5)";
+
+            overlay.appendChild(imgGrande);
+            document.body.appendChild(overlay);
+
+            // fechar ao clicar
+            overlay.addEventListener("click", () => overlay.remove());
+        });
+    });
+
+});
+//mostra em qual página o usuário está (DEIXA O LINK DA PÁGINA NEGRITO E COM UNDERLINE)
+const linksMenu = document.querySelectorAll("nav a");
+
+linksMenu.forEach(link => {
+    if (link.href.includes(location.pathname)) {
+        link.style.fontWeight = "bold";
+        link.style.textDecoration = 'underline';
+    }
+});
+//BOTÃO DARK/LIGHT todas as páginas
+const switcher = document.querySelector('.btn'); /*para obter a referência do botão*/
+
+switcher.addEventListener('click', function(){
+    document.body.classList.toggle('dark-theme')
+
+    var className = document.body.className;
+    if(className == "light-theme") {
+        this.textContent ="Dark";
+        console.log('current class name: ' + className);
+    }
+    else{
+        this.textContent = "Light";
+    }
+});
+</script>
+
+    <noscript></noscript>
+    <!-- BOTÃO DE VOLTAR AO TOPO -->
+    <a href="#topo" class="seta">↑</a><br><br>
+    <div class="footer-pai">
+        <div class="footer-1">Atrações Brasil - Todos os direitos reservados - 2025</div>
+        <div class="footer-2">POLÍTICA DE PROTEÇÃO DE DADOS - <a
+                href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi/modelo_ppdp.pdf">&nbsp;Clique
+                aqui</a></div>
+        <div class="footer-3">Siga-nos:<br>📷Instagram: @atracoesbrasil<br>🎵Tiktok: Atracoes_Brasil</div>
+    </div>
+</body>
+
+</html>
